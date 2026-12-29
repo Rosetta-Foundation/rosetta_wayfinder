@@ -1,3 +1,4 @@
+import { Appearance } from '../../ui/Appearance';
 import {
   useEffect,
   useRef,
@@ -1282,6 +1283,7 @@ export function ReadyRoomApp({ handler }: ReadyRoomAppProps) {
           <p className="rr-kicker">Wayfinder</p>
           <h1 className="rr-title">Ready Room</h1>
         </div>
+        <Appearance />
         <p className="rr-boundary">
           Chats are saved on this computer. Up to 4 screenshots are prepared on
           this machine and are not kept after a turn. A pasted path is not

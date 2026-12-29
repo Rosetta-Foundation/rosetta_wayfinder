@@ -183,3 +183,7 @@ See [DEMO.md](DEMO.md) for the demo script and seeded data instructions.
 ## License
 
 [Apache-2.0](LICENSE) — Copyright 2026 Rosetta Foundation.
+
+## Appearance
+
+Wayfinder and its local Ready Room follow the device by default. Choose Light or Dark in the header to override it. Choosing System clears the override. Only a fixed preference is stored, locally per webview or browser origin. When storage is unavailable it applies to the open view.
