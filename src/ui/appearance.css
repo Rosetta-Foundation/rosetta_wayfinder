@@ -1,0 +1,16 @@
+select.appearance {
+  font:
+    500 0.94rem system-ui,
+    sans-serif;
+  padding: 0.5rem 0.7rem;
+  min-height: 44px;
+  border-radius: 0.65rem;
+  background: var(--rr-bg-raise, var(--panel));
+  color: var(--rr-text, var(--text));
+  border: 1px solid var(--rr-muted, var(--muted));
+  margin-inline-start: auto;
+}
+select.appearance:focus-visible {
+  outline: 3px solid var(--rr-focus, var(--accent));
+  outline-offset: 3px;
+}

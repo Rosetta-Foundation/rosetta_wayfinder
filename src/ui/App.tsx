@@ -1,3 +1,4 @@
+import { Appearance } from './Appearance';
 import { useEffect, useState } from "react";
 import { getAppHandler } from "../container";
 import { LedgerEntry, QueueState, WorkspaceInit } from "../types";
@@ -114,6 +115,7 @@ export const App = () => {
     return (
       <main className="shell shell--center">
         <Logo size={48} />
+        <Appearance />
         <p className="status status--error">{error}</p>
       </main>
     );
@@ -129,6 +131,7 @@ export const App = () => {
             Chronicle is the memory. Wayfinder is the guide.
           </p>
         </div>
+        <Appearance />
       </header>
 
       {error && <p className="status status--error">{error}</p>}

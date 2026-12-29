@@ -1,3 +1,4 @@
+import { Appearance } from './Appearance';
 import { useState } from "react";
 import { getAppHandler } from "../container";
 import type { WorkspaceInit } from "../types";
@@ -48,6 +49,7 @@ export const Onboarding = ({ onComplete }: Props) => {
               Chronicle is the memory. Wayfinder is the guide.
             </p>
           </div>
+          <Appearance />
         </div>
 
         <p className="onboarding__intro">
